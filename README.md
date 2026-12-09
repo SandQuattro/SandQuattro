@@ -1,8 +1,8 @@
-<a href= "https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=sandquattro&custom_title=Igor's%20Github%20Stats&count_private=true&include_all_commits=true&show_icons=true&theme=github_dark&line_height=27&border_color=00FF00" />
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img align="left" src="https://github-stats-extended.vercel.app/api?username=sandquattro&custom_title=Igor's%20Github%20Stats&count_private=true&include_all_commits=true&show_icons=true&theme=github_dark&line_height=27&border_color=00FF00" />
 </a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
- <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandquattro&langs_count=3&hide=makefile,dockerfile,html&theme=github_dark&border_color=00FF00" />
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img align="left" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sandquattro&langs_count=3&hide=makefile,dockerfile,html&theme=github_dark&border_color=00FF00" />
 </a>
 <br><br><br><br><br><br><br><br><br>
 
@@ -10,7 +10,24 @@
 
 
 ### Hi there 👋 
-🔭 Below is a list of my golang projects i’m currently working on...
+🔭 Below is a list of my Rust & Golang projects I’m currently working on...
+
+### [Highly Secure Post-Quantum Steganography-based Agent Vault (`pvault`)](https://github.com/SandQuattro/agent-vault)
+![Repository Top Language](https://img.shields.io/github/languages/top/sandquattro/agent-vault)
+![Rust Version](https://img.shields.io/badge/rust-1.88%2B-orange)
+![Github Repository Size](https://img.shields.io/github/repo-size/sandquattro/agent-vault)
+![Github Open Issues](https://img.shields.io/github/issues/sandquattro/agent-vault)
+![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-green)
+![GitHub last commit](https://img.shields.io/github/last-commit/sandquattro/agent-vault)
+![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/agent-vault)
+
+<a href="https://github.com/SandQuattro/agent-vault">
+<img src="https://github.com/user-attachments/assets/256ed0e1-c4cc-4b93-b342-756554a873ae" width="500px"></a>
+
+
+> A local, pure-Rust (zero C dependencies), post-quantum encrypted secret broker (`Argon2id` + `ML-KEM-1024` + `XChaCha20-Poly1305`, `ML-DSA-87` signed policies, `BLAKE3` audit chain) with steganographic PNG backups (`Shamir M-of-N` / `ML-KEM-1024`). Lets AI coding agents (Claude Code, Codex, etc.) run real CLIs (`gh`, `wrangler`, `aws`, `psql`, `stripe`, `glab`, or pinned custom tools) via thin shims and a hardened local daemon with streaming secret scrubbing and interactive human approvals — without ever exposing secret values to the agent, its environment, or its transcripts.
+
+
 
 ### Single Sign-On
 ![Go Report](https://goreportcard.com/badge/github.com/SandQuattro/golang-sso-echo)
