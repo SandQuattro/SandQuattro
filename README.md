@@ -39,7 +39,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/agent-vault)
 
 <a href="https://github.com/SandQuattro/agent-vault">
-<img src="https://github.com/user-attachments/assets/256ed0e1-c4cc-4b93-b342-756554a873ae" width="500px"></a>
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/agent-vault.jpg" width="500px"></a>
 
 
 > A local, pure-Rust (zero C dependencies), post-quantum encrypted secret broker (`Argon2id` + `ML-KEM-1024` + `XChaCha20-Poly1305`, `ML-DSA-87` signed policies, `BLAKE3` audit chain) with steganographic PNG backups (`Shamir M-of-N` / `ML-KEM-1024`). Lets AI coding agents (Claude Code, Codex, etc.) run real CLIs (`gh`, `wrangler`, `aws`, `psql`, `stripe`, `glab`, or pinned custom tools) via thin shims and a hardened local daemon with streaming secret scrubbing and interactive human approvals — without ever exposing secret values to the agent, its environment, or its transcripts.
@@ -57,8 +57,8 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/golang-sso-echo)
 ### [Single Sign-On Echo](https://github.com/SandQuattro/golang-sso-echo)
 
-<a href="https://github.com/SandQuattro/golang-sso">
-<img src="https://github.com/user-attachments/assets/3e37715b-f57c-4c77-aa7e-56dda579dbba" width="500px"></a>
+<a href="https://github.com/SandQuattro/golang-sso-echo">
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/golang-sso-echo.jpg" width="500px"></a>
 
 
 > Argon2 based sso service, written in golang. Provides a set of methods necessary for users registration / authorization  in the company's systems, refreshing the jwt token, as well as user management methods, like change password, email password renewal, also providing oauth authorization through such systems as Google, VK, Mail.ru, using OAuth2.0 protocol specification (rfc6749)
@@ -73,8 +73,8 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/sandquattro/websocket-multipart-storage)
 ![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/websocket-multipart-storage)
 
-<a href="https://github.com/SandQuattro/websocket-multipart-upload">
-<img src="https://github.com/user-attachments/assets/6b73df1a-97ca-4da9-be4e-787e5bf130d6" width="500px"></a>
+<a href="https://github.com/SandQuattro/websocket-multipart-storage">
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/websocket-multipart-storage.jpg" width="500px"></a>
 
 
 > Websocket multipart file uploader, golang backend using chunks transfer to AWS S3 multipart processor
@@ -95,7 +95,7 @@
 ### [Faceted Bitmap Search](https://github.com/SandQuattro/faceted-bitmap-search)
 
 <a href="https://github.com/SandQuattro/faceted-bitmap-search">
-<img src="https://github.com/user-attachments/assets/15a40f86-e4dc-4288-a22e-3546702548c9" width="500px"></a>
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/faceted-bitmap-search.jpg" width="500px"></a>
 
 
 > Here comes high performance faceted bitmap huge dataset searching
@@ -111,7 +111,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/sse-streaming)
 
 <a href="https://github.com/SandQuattro/sse-streaming">
-<img src="https://github.com/user-attachments/assets/834da5e7-dab8-4b42-87b3-da71301b6184" width="500px"></a>
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/sse-streaming.jpg" width="500px"></a>
 
 
 > The Core SSE Demo API (here and after referred to as API) provides a set of methods necessary for multiple file uploading and upload process Server Sent Events (SSE) streaming to frontend application. Can be useful for realtime data visualization, like file upload / processing progress, currency rates, etc.. It's one way, from server to client. If you need two-way communication, use websockets.
@@ -127,7 +127,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/golang-blockchain)
 
 <a href="https://github.com/SandQuattro/golang-blockchain">
-<img src="https://github.com/user-attachments/assets/2ec1f143-7117-4279-b3c2-1dc8779987d1" width="500px"></a>
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/golang-blockchain.jpg" width="500px"></a>
 
 > simple blockchain implementation. Educational purposes
 
@@ -143,7 +143,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/hashmap-implementation)
 
 <a href="https://github.com/SandQuattro/hashmap-implementation">
-<img src="https://github.com/user-attachments/assets/3678fb55-8814-4a06-b1c2-82e11bc37465" width="500px"></a>
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/hashmap-implementation.jpg" width="500px"></a>
 
 
 > some golang hashmap internals implementation. Educational purposes
