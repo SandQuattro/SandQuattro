@@ -12,6 +12,23 @@
 ### Hi there 👋 
 🔭 Below is a list of my Rust & Golang projects I’m currently working on...
 
+### [Warcraft I RTS Rewrite in Go + Ebitengine (`warcraft`)](https://github.com/SandQuattro/warcraft)
+![Repository Top Language](https://img.shields.io/github/languages/top/sandquattro/warcraft)
+![Go Version](https://img.shields.io/github/go-mod/go-version/sandquattro/warcraft)
+![Ebitengine Version](https://img.shields.io/badge/ebitengine-2.9.9-blue)
+![Github Repository Size](https://img.shields.io/github/repo-size/sandquattro/warcraft)
+![Github Open Issues](https://img.shields.io/github/issues/sandquattro/warcraft)
+![GitHub last commit](https://img.shields.io/github/last-commit/sandquattro/warcraft)
+![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/warcraft)
+
+<a href="https://github.com/SandQuattro/warcraft">
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/warcraft.jpg" width="500px"></a>
+
+
+> A from-scratch reconstruction of **Warcraft: Orcs & Humans (1.21)** in **Go (`1.26`) + Ebitengine (`2.9.9`)** featuring all 24 Human and Orc campaign missions, balance and animation timings verified against `WAR.EXE` / `DATA.WAR`, and no original game assets committed to git (distribution-clean with a built-in macOS in-app resource importer). Includes both **Classic** and Retina **Enhanced/Remastered** rendering modes (live `F9` toggle), Kage GPU shaders for animated water and organic fBM fog of war with persistent terrain/building memory, full combat/magic/economy/AI systems, save/load slots, standalone character animation viewer, map editor, and signed macOS `.app` packaging.
+
+
+
 ### [Broforce Rewrite in Rust + Bevy (`broforce-rs`)](https://github.com/SandQuattro/broforce)
 ![Repository Top Language](https://img.shields.io/github/languages/top/sandquattro/broforce)
 ![Rust Version](https://img.shields.io/badge/rust-1.100-orange)
