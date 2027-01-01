@@ -181,6 +181,23 @@
 
 
 > A reusable, game-agnostic **Rust + Bevy (`0.20.1`)** library powering 2D platformers with 361 tests and zero game-specific assets or rules. Provides deterministic 60 Hz swept-AABB tile physics with frame interpolation, LDtk v1.5.3 and Tiled JSON map loaders, destructible pixel-and-tile worlds with island collapse, Verlet ropes and collapsible rope bridges, 2D platformer grid A* pathfinding and steering, pickups/doors/elevators/triggers, data-driven letterboxed cutscenes, 1–4 player local co-op and listen-server online multiplayer (UDP reliable/unreliable transport, client prediction, interpolation, Tailscale discovery & Room Codes, RFC 6455 WebSocket Funnel bridge, and standalone VPS UDP relay), embedded WGSL post-processing shaders (shockwave distortion, heat haze, 3D-LUT color grading, multi-pass bloom, and GPU foliage sway), spatial level audio, atomic JSON saves, on-demand SHA-256 HTTPS asset pack streaming, and live hot reload.
+
+
+
+### [Flashback: The Quest for Identity Remake in Rust + Bevy (`flashback-rs`)](https://github.com/SandQuattro/flashback-rs)
+![Repository Top Language](https://img.shields.io/github/languages/top/sandquattro/flashback-rs)
+![Rust Version](https://img.shields.io/badge/rust-1.100-orange)
+![Bevy Version](https://img.shields.io/badge/bevy-0.20.1-blue)
+![Github Repository Size](https://img.shields.io/github/repo-size/sandquattro/flashback-rs)
+![Github Open Issues](https://img.shields.io/github/issues/sandquattro/flashback-rs)
+![GitHub last commit](https://img.shields.io/github/last-commit/sandquattro/flashback-rs)
+![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/flashback-rs)
+
+<a href="https://github.com/SandQuattro/flashback-rs">
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/flashback-rs.jpg" width="500px"></a>
+
+
+> A from-scratch remake of **Flashback: The Quest for Identity** (Delphine Software, DOS CD release) in **Rust + Bevy (`0.20.1`)** built on [`platformer-core`](https://github.com/SandQuattro/platform-core) for macOS (Apple Silicon / Metal), with zero original game files committed to git (Python extractors + optional on-demand HTTPS/S3/R2 asset pack streaming). Levels 1 (**Titan Jungle**, 26 rooms) and 2 (**New Washington**, 56 rooms, 4-station Subway, 6 Job Center missions, Ian's clinic, Titan Travel) are stitched into seamless continuous worlds with smooth physics, both vector-drawn and video cutscenes, AdLib-synthesized music with smooth crossfades, rebindable keyboard & gamepad controls, Fresnel energy shields & force fields, cyberpunk street rain, 2D bloom/color-grading/heat-haze/shockwave WGSL shaders, and original `.PGE`/`.OBJ`/`.ANI` script parity.
 <!--
 **SandQuattro/SandQuattro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
