@@ -164,6 +164,23 @@
 
 
 > An exact from-scratch rewrite of Broforce in **Rust + Bevy (`0.20.1`)** for macOS (Apple Silicon / Metal), following the OpenMW model with locally extracted prefabs and `Assembly-CSharp.dll` parity (no original game assets committed to git). Features 1-to-1 `Level1a` parallax backdrop and `ParallaxFollow` math, full prefab-driven terrain (dirt, 256-mask brick/stone, caves, bridges, ladders, barrels, doors, and opening HeroTransport truck), gameplay doodads (breakable cages with Hobro & `SaveMe` bubble, raising-flag checkpoints, PureEvil, and Mooks), playable Rambro with original ballistics, knife wall-climbing, swept AABB collision, gamepad support, and an automated pixel-comparison harness against the live original via Unity Inspector MCP.
+
+
+
+### [2D Platformer Engine Library in Rust + Bevy (`platformer-core`)](https://github.com/SandQuattro/platform-core)
+![Repository Top Language](https://img.shields.io/github/languages/top/sandquattro/platform-core)
+![Rust Version](https://img.shields.io/badge/rust-1.100-orange)
+![Bevy Version](https://img.shields.io/badge/bevy-0.20.1-blue)
+![Github Repository Size](https://img.shields.io/github/repo-size/sandquattro/platform-core)
+![Github Open Issues](https://img.shields.io/github/issues/sandquattro/platform-core)
+![GitHub last commit](https://img.shields.io/github/last-commit/sandquattro/platform-core)
+![GitHub contributors](https://img.shields.io/github/contributors/sandquattro/platform-core)
+
+<a href="https://github.com/SandQuattro/platform-core">
+<img src="https://raw.githubusercontent.com/SandQuattro/SandQuattro/main/assets/platform-core.jpg" width="500px"></a>
+
+
+> A reusable, game-agnostic **Rust + Bevy (`0.20.1`)** library powering 2D platformers with 361 tests and zero game-specific assets or rules. Provides deterministic 60 Hz swept-AABB tile physics with frame interpolation, LDtk v1.5.3 and Tiled JSON map loaders, destructible pixel-and-tile worlds with island collapse, Verlet ropes and collapsible rope bridges, 2D platformer grid A* pathfinding and steering, pickups/doors/elevators/triggers, data-driven letterboxed cutscenes, 1–4 player local co-op and listen-server online multiplayer (UDP reliable/unreliable transport, client prediction, interpolation, Tailscale discovery & Room Codes, RFC 6455 WebSocket Funnel bridge, and standalone VPS UDP relay), embedded WGSL post-processing shaders (shockwave distortion, heat haze, 3D-LUT color grading, multi-pass bloom, and GPU foliage sway), spatial level audio, atomic JSON saves, on-demand SHA-256 HTTPS asset pack streaming, and live hot reload.
 <!--
 **SandQuattro/SandQuattro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
